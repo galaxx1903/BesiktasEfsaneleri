@@ -1,0 +1,30 @@
+:root { --renk: #1f4e8c; --acik: #eef3fa; --metin: #1b1b1b; --kenar: #c9d3e3; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, "Segoe UI", Arial, sans-serif; color: var(--metin); line-height: 1.6; background: #fff; overflow-wrap: anywhere; }
+.ust { background: var(--renk); color: #fff; padding: 0.75rem 1rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.logo { font-weight: 700; font-size: 1.15rem; }
+nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem; margin: 0; padding: 0; }
+nav a { color: #fff; text-decoration: none; padding: 0.4rem 0.75rem; border-radius: 6px; display: inline-block; }
+nav a:hover, nav a[aria-current="page"] { background: rgba(255,255,255,0.22); }
+main { max-width: 960px; margin: 0 auto; padding: 1.25rem 1rem 2rem; }
+.alt { text-align: center; padding: 1rem; color: #555; border-top: 1px solid var(--kenar); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #ffb703; outline-offset: 2px; }
+.hero { background: var(--acik); border: 1px solid var(--kenar); border-radius: 10px; padding: 1.5rem; }
+.sayac-kutu { font-size: 1.1rem; }
+.dugme, button { background: var(--renk); color: #fff; border: 0; border-radius: 6px; padding: 0.6rem 1.1rem; font-size: 1rem; cursor: pointer; text-decoration: none; display: inline-block; }
+.dugme:hover, button:hover { background: #163a6a; }
+label { display: block; font-weight: 600; margin-bottom: 0.25rem; }
+input[type="text"], textarea { width: 100%; padding: 0.55rem; font: inherit; border: 1px solid #7a8aa5; border-radius: 6px; }
+.arama { margin-bottom: 1rem; }
+.arama-satir { display: flex; gap: 0.5rem; }
+.arama-satir input { flex: 1; min-width: 0; }
+.kartlar { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
+.kart { border: 1px solid var(--kenar); border-radius: 10px; padding: 1rem; background: #fff; }
+.kart[hidden] { display: none; }
+.kart h2 { margin: 0 0 0.4rem; font-size: 1.2rem; color: var(--renk); }
+.bilgi { font-size: 0.9rem; font-weight: 600; background: var(--acik); padding: 0.3rem 0.6rem; border-radius: 6px; display: inline-block; }
+.bos { background: #fff4e5; border: 1px solid #f0c27b; padding: 0.75rem; border-radius: 6px; }
+.alan { margin-bottom: 1rem; }
+.hata { color: #b00020; font-weight: 600; }
+.basari { color: #1b6e2b; font-weight: 600; }
+@media (max-width: 480px) { .arama-satir { flex-wrap: wrap; } .arama-satir button { width: 100%; } }
