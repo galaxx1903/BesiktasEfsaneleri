@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block baslik %}Ekle{% endblock %}
+{% block icerik %}
+<h1>Yeni içerik ekle</h1>
+<form id="ekle-form" novalidate>
+  <div class="alan">
+    <label for="baslik">Başlık (zorunlu)</label>
+    <input type="text" id="baslik" name="baslik" maxlength="100">
+  </div>
+  <div class="alan">
+    <label for="aciklama">Açıklama (zorunlu)</label>
+    <textarea id="aciklama" name="aciklama" rows="4"></textarea>
+  </div>
+  <div class="alan">
+    <label for="bilgi">Rol / sezon bilgisi</label>
+    <input type="text" id="bilgi" name="bilgi" maxlength="100" placeholder="Örn. Rol: Futbolcu">
+  </div>
+  <button type="submit" class="dugme">Kaydet</button>
+  <p id="mesaj" role="status" aria-live="polite"></p>
+</form>
+{% endblock %}

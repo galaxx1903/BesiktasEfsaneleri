@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block baslik %}Ana Sayfa{% endblock %}
+{% block icerik %}
+<section class="hero">
+  <h1>{{ site_adi }}</h1>
+  <p class="hedef"><strong>Hedef kitle:</strong> {{ hedef_kitle }}.</p>
+  <p>Bu site, Beşiktaş'ın şampiyonluklarını ve kulübün tarihine damga vuran efsane futbolcu, teknik direktör ve başkanlarını kısa açıklamalarla anlatır. İçerikleri başlığa göre arayabilir, kendi bildiğiniz bir efsaneyi ya da şampiyonluk hikâyesini listeye ekleyebilirsiniz.</p>
+  <p class="sayac-kutu">Veritabanında şu an <strong>{{ sayi }}</strong> içerik var.</p>
+  <a class="dugme" href="{{ url_for('icerikler') }}">İçeriklere git</a>
+</section>
+{% endblock %}

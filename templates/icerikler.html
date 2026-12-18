@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block baslik %}İçerikler{% endblock %}
+{% block icerik %}
+<h1>İçerikler</h1>
+<div class="arama">
+  <label for="arama">Başlıkta ara</label>
+  <div class="arama-satir">
+    <input type="text" id="arama" autocomplete="off" placeholder="Örn. Copilot">
+    <button type="button" id="temizle">Temizle</button>
+  </div>
+  <p id="sayac" role="status" aria-live="polite">Yükleniyor...</p>
+</div>
+<p id="bos-mesaj" class="bos" hidden>Aramanızla eşleşen içerik bulunamadı.</p>
+<div id="kartlar" class="kartlar"></div>
+{% endblock %}
