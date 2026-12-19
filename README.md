@@ -37,9 +37,10 @@ Tüm kayıtları JSON dizisi olarak döndürür.
 ```
 
 ### POST /api/icerikler
-İstek gövdesi: `{"baslik": "...", "aciklama": "...", "bilgi": "..."}`
+`Content-Type: application/json` başlığıyla gönderilir. İstek gövdesi bir JSON nesnesidir: `{"baslik": "...", "aciklama": "...", "bilgi": "..."}` (`bilgi` isteğe bağlıdır).
 - Başarılı: `201` ve oluşturulan kayıt
-- Başlık veya açıklama boşsa: `400` ve `{"hata": "Başlık boş olamaz."}`
+- Başlık boşsa: `400` ve `{"hata": "Başlık boş olamaz."}`
+- Açıklama boşsa: `400` ve `{"hata": "Açıklama boş olamaz."}`
 
 ## Sayfalar
 Ana Sayfa (`/`), İçerikler (`/icerikler`), Ekle (`/ekle`), Hakkında (`/hakkinda`)
