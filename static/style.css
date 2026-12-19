@@ -8,7 +8,8 @@ nav a { color: #fff; text-decoration: none; padding: 0.4rem 0.75rem; border-radi
 nav a:hover, nav a[aria-current="page"] { background: rgba(255,255,255,0.22); }
 main { max-width: 960px; margin: 0 auto; padding: 1.25rem 1rem 2rem; }
 .alt { text-align: center; padding: 1rem; color: #555; border-top: 1px solid var(--kenar); }
-a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #ffb703; outline-offset: 2px; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #000; outline-offset: 2px; }
+nav a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 .hero { background: var(--acik); border: 1px solid var(--kenar); border-radius: 10px; padding: 1.5rem; }
 .sayac-kutu { font-size: 1.1rem; }
 .dugme, button { background: var(--renk); color: #fff; border: 0; border-radius: 6px; padding: 0.6rem 1.1rem; font-size: 1rem; cursor: pointer; text-decoration: none; display: inline-block; }

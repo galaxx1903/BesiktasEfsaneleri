@@ -3,7 +3,7 @@
 BPR201 Final Projesi: Flask + SQLite ile yapılmış, Beşiktaş'ın efsanelerini ve şampiyonluklarını anlatan kişisel web sitesi.
 Ziyaretçiler içerikleri başlığa göre arayabilir ve yeni içerik ekleyebilir.
 
-GitHub: "https://github.com/galaxx1903/Besiktas-Efsaneleri"
+GitHub: "https://github.com/galaxx1903/BesiktasEfsaneleri.git"
 
 ## Kurulum ve çalıştırma
 
